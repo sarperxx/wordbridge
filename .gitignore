@@ -1,0 +1,26 @@
+# Secrets (the add-on keeps the token only in the OS password store; these are a safety net)
+.env
+.env.*
+*.token
+wanikani-token*
+secrets/
+
+# Local add-on data (cache, log, approvals); only user_files/README.txt is tracked
+**/user_files/*
+!addon/user_files/README.txt
+*.sqlite
+*.sqlite3
+*.db
+*.log
+meta.json
+
+# Build output and Python
+*.ankiaddon
+dist/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# macOS
+.DS_Store

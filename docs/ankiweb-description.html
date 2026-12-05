@@ -1,0 +1,27 @@
+<b>Unofficial.</b> Word Bridge is a free, independent add-on. It is not made, endorsed or supported by WaniKani or Tofugu LLC.
+
+Word Bridge looks up each word of your notes on WaniKani and writes what it finds as <b>wk:: tags</b>: whether you know the word (<i>wk::vocab::known</i>, <i>learning</i>, <i>burned</i>, <i>not-in-wk</i>…), whether you know its kanji (<i>wk::kanji::all-known</i>, <i>some-unknown</i>…) and its WaniKani level (<i>wk::level::05</i>). Search with them, e.g. <i>tag:wk::vocab::known OR tag:wk::vocab::burned</i>, or build filtered decks.
+
+<b>How it works</b>
+<ul>
+<li>You choose one deck, note type and word field in Tools → Word Bridge → Settings…</li>
+<li>New notes (e.g. from Yomitan) are tagged a few seconds after they are added.</li>
+<li>A bulk refresh, with a preview first, updates existing notes as your WaniKani progress changes; an optional daily refresh does it for you.</li>
+<li>A small read-only panel under the deck list shows your WaniKani level, waiting reviews and lessons, today's cards and a combined word count.</li>
+<li>English and Turkish interface.</li>
+</ul>
+
+<b>Safe by design</b>
+<ul>
+<li>Writes only tags starting with <i>wk::</i>, only on the chosen deck and note type, and only in profiles where you allowed it. Never changes fields, other tags, cards or decks; never deletes anything.</li>
+<li>Every change is one undo step, and one command removes every wk:: tag it wrote.</li>
+<li>Your WaniKani token is entered inside Anki and kept only in your system's password store (macOS Keychain, Windows Credential Manager, Linux Secret Service), never in a file or the settings. A read-only token is enough.</li>
+<li>Connects only to api.wanikani.com, with read requests only. No telemetry.</li>
+<li>Free WaniKani accounts work: levels your subscription does not include are not used.</li>
+</ul>
+
+<b>Requirements:</b> Anki 26.9.4+, a WaniKani account and API token. Windows and Linux support is experimental until testers confirm it.
+
+<b>License:</b> MIT (compatible with the AGPL-3.0 that AnkiWeb requires for add-ons); the license text is included in the add-on as LICENSE.txt.
+
+Setup guide, source code and bug reports: <a href="https://github.com/sarperxx/wordbridge">https://github.com/sarperxx/wordbridge</a>
