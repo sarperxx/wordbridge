@@ -57,7 +57,9 @@ Every change is one undo step (**Edit → Undo**), and **Tools → Word Bridge �
 
 ## Install and set up
 
-See [INSTALL.md](INSTALL.md). In short: install the add-on, choose your deck, note type and word field in **Tools → Word Bridge → Settings…**, save your WaniKani token, allow tag writing in your profile, then preview and run a bulk refresh.
+From AnkiWeb: **Tools → Add-ons → Get Add-ons…** and enter the code **1484031492** ([AnkiWeb page](https://ankiweb.net/shared/info/1484031492)). Or download `word-bridge.ankiaddon` from the [releases page](https://github.com/sarperxx/wordbridge/releases).
+
+See [INSTALL.md](INSTALL.md) for the full setup. In short: install the add-on, choose your deck, note type and word field in **Tools → Word Bridge → Settings…**, save your WaniKani token, allow tag writing in your profile, then preview and run a bulk refresh.
 
 ## Source code and bug reports
 

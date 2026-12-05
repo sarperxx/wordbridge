@@ -10,7 +10,7 @@ Before the first install, and before the first bulk refresh: **File → Create B
 
 ## 2. Install the add-on
 
-**From AnkiWeb** (recommended): in Anki, **Tools → Add-ons → Get Add-ons…**, enter the code shown on the add-on's AnkiWeb page, then restart Anki.
+**From AnkiWeb** (recommended): in Anki, **Tools → Add-ons → Get Add-ons…**, enter the code **1484031492**, then restart Anki. The add-on's AnkiWeb page: https://ankiweb.net/shared/info/1484031492
 
 **From a file**: download `word-bridge.ankiaddon` from the [releases page](https://github.com/sarperxx/wordbridge/releases), then in Anki **Tools → Add-ons → Install from file…**, choose the file and restart Anki.
 
